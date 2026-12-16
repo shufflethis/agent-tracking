@@ -1,4 +1,5 @@
 import { ENTRIES } from "@/lib/changelog";
+import { faqPageMarkdown } from "@/lib/faq-page";
 import { guideBySlug, guides } from "@/lib/guides";
 import { homeContent } from "@/lib/home-content";
 import { CONNECT_CLAUDE, DOCTOR_COMMAND } from "@/lib/agents/format";
@@ -146,6 +147,8 @@ export async function GET(_request: Request, { params }: { params: Promise<{ pat
   else if (path === "/de/docs") body = docs("de");
   else if (path === "/changelog") body = changelog("en");
   else if (path === "/de/changelog") body = changelog("de");
+  else if (path === "/faq") body = faqPageMarkdown("en");
+  else if (path === "/de/faq") body = faqPageMarkdown("de");
   else if (path === "/guides") body = guideIndex("en");
   else if (path === "/de/guides") body = guideIndex("de");
   else if (path.startsWith("/guides/")) body = guide("en", path.slice("/guides/".length));

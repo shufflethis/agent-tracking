@@ -64,6 +64,7 @@ export const PATH_LOCALES: Record<string, readonly Locale[]> = {
   "/websites": ["en", "de"],
   "/changelog": ["en", "de"],
   "/guides": ["en", "de"],
+  "/faq": ["en", "de"],
   "/imprint": ["en", "de"],
   "/privacy": ["en", "de"],
   "/terms": ["en", "de"],
@@ -162,6 +163,7 @@ type Dict = {
     websites: string;
     changelog: string;
     docs: string;
+    faq: string;
     demo: string;
     pricing: string;
     login: string;
@@ -198,6 +200,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "AI agents on your website",
       changelog: "Changelog",
       docs: "Documentation",
+      faq: "FAQ",
       demo: "Demo page",
       pricing: "Plans",
       login: "Sign in",
@@ -232,6 +235,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "KI-Agenten auf deiner Website",
       changelog: "Changelog",
       docs: "Dokumentation",
+      faq: "FAQ",
       demo: "Demo-Seite",
       pricing: "Pläne",
       login: "Anmelden",
@@ -266,6 +270,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "Agentes de IA en tu web",
       changelog: "Novedades",
       docs: "Documentación",
+      faq: "FAQ",
       demo: "Demo interactiva",
       pricing: "Planes",
       login: "Entrar",
@@ -300,6 +305,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "Agentes de IA no seu site",
       changelog: "Changelog",
       docs: "Documentação",
+      faq: "FAQ",
       demo: "Página demo",
       pricing: "Planos",
       login: "Entrar",
@@ -334,6 +340,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "Agents IA sur votre site",
       changelog: "Nouveautés",
       docs: "Documentation",
+      faq: "FAQ",
       demo: "Page démo",
       pricing: "Tarifs",
       login: "Connexion",
@@ -368,6 +375,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "Agenci AI na Twojej stronie",
       changelog: "Lista zmian",
       docs: "Dokumentacja",
+      faq: "FAQ",
       demo: "Strona demo",
       pricing: "Plany",
       login: "Zaloguj się",
@@ -402,6 +410,7 @@ export const DICT: Record<Locale, Dict> = {
       websites: "Webサイト向けAI分析",
       changelog: "更新履歴",
       docs: "ドキュメント",
+      faq: "FAQ",
       demo: "デモページ",
       pricing: "料金プラン",
       login: "ログイン",

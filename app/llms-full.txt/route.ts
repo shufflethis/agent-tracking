@@ -20,7 +20,7 @@ Category: agent monitoring for your own agents, and ${c.category}.
 
 ${c.definitionMore}
 
-Site: ${SITE_ORIGIN} · Docs: ${SITE_ORIGIN}/docs · Demo: ${SITE_ORIGIN}/demo · Source: ${GITHUB_URL} (AGPL-3.0) · German: ${SITE_ORIGIN}/de
+Site: ${SITE_ORIGIN} · FAQ: ${SITE_ORIGIN}/faq · Docs: ${SITE_ORIGIN}/docs · Demo: ${SITE_ORIGIN}/demo · Source: ${GITHUB_URL} (AGPL-3.0) · German: ${SITE_ORIGIN}/de (FAQ: ${SITE_ORIGIN}/de/faq)
 
 ## Monitor your own agents
 

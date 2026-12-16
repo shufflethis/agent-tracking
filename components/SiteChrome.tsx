@@ -99,6 +99,7 @@ export default function SiteChrome({ locale, children }: { locale: Locale; child
                   <li><Link href={`${L("/")}#plans`}>{d.nav.pricing}</Link></li>
                   <li><Link href={L("/changelog")}>{d.foot.changelog}</Link></li>
                   <li><Link href={L("/docs")}>{d.foot.docs}</Link></li>
+                  <li><Link href={L("/faq")}>{d.foot.faq}</Link></li>
                   <li><Link href={login}>{d.foot.login}</Link></li>
                 </ul>
               </div>

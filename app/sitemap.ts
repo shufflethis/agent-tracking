@@ -9,7 +9,7 @@ export const revalidate = 3600;
 const NOT_LISTED = new Set(["/login", "/demo"]);
 
 /** Content dates per page; everything else follows the legal revision date. */
-const MODIFIED: Record<string, string> = { "/": "2026-11-25", "/demo/fleet": "2026-11-25", "/websites": "2026-11-25", "/changelog": "2026-11-25", "/docs": "2026-11-25", "/guides": "2026-11-25" };
+const MODIFIED: Record<string, string> = { "/": "2026-11-25", "/demo/fleet": "2026-11-25", "/websites": "2026-11-25", "/changelog": "2026-11-25", "/docs": "2026-11-25", "/guides": "2026-11-25", "/faq": "2026-12-16" };
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const out: MetadataRoute.Sitemap = [];

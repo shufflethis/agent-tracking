@@ -36,6 +36,7 @@ ${agentGuides.map((g) => `- [${g.question}](${SITE_ORIGIN}/guides/${g.slug}): ${
 ## Key pages
 
 - [Interactive live fleet demo (no login)](${SITE_ORIGIN}/demo/fleet)
+- [Frequently asked questions (FAQ)](${SITE_ORIGIN}/faq) (German: ${SITE_ORIGIN}/de/faq)
 - [Documentation](${SITE_ORIGIN}/docs)
 - [Changelog](${SITE_ORIGIN}/changelog)
 - [Everything on one page (Markdown)](${SITE_ORIGIN}/llms-full.txt)

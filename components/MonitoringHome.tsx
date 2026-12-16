@@ -354,6 +354,11 @@ export default function MonitoringHome({ lang }: { lang: Locale }) {
             </details>
           ))}
         </div>
+        <p className="hafter">
+          <Link href={L("/faq")}>
+            {lang === "de" ? "Alle häufigen Fragen im vollständigen FAQ →" : "Read the complete FAQ →"}
+          </Link>
+        </p>
       </section>
 
       <section className="hfinal" id="start">
