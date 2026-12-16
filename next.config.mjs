@@ -38,6 +38,8 @@ const nextConfig = {
         { source: "/de/docs", destination: "/api/md/de/docs", has: markdownAccept },
         { source: "/changelog", destination: "/api/md/changelog", has: markdownAccept },
         { source: "/de/changelog", destination: "/api/md/de/changelog", has: markdownAccept },
+        { source: "/faq", destination: "/api/md/faq", has: markdownAccept },
+        { source: "/de/faq", destination: "/api/md/de/faq", has: markdownAccept },
         { source: "/guides", destination: "/api/md/guides", has: markdownAccept },
         { source: "/de/guides", destination: "/api/md/de/guides", has: markdownAccept },
         { source: "/guides/:slug*", destination: "/api/md/guides/:slug*", has: markdownAccept },
