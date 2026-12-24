@@ -4,8 +4,8 @@ import GuideIndex from "@/components/GuideIndex";
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: "Guides: how to measure AI agents on your website",
-  description: "How to measure AI agent behaviour, see whether agents buy on your site, know which assistants send visitors, verify AI crawlers, track MCP and WebMCP tool calls, and do it without a cookie banner.",
+  title: "Guides: AI agent monitoring & MCP security",
+  description: "Guides to monitoring Claude Code, Cursor and cron agents, auditing MCP servers and stopping runaway loops, plus measuring AI agent traffic on your website.",
   alternates: { canonical: "/guides", languages: { en: "/guides", de: "/de/guides", "x-default": "/guides" } },
 };
 
